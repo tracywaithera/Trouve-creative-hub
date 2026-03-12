@@ -1,0 +1,7 @@
+{
+  "name": "Trouve Creative Suite",
+  "description": "Minimalist AI-powered creative studio for professional logos, high-conversion landing pages, and viral content concepts.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
